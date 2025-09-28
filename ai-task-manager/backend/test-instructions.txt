@@ -1,0 +1,1 @@
+Add unit tests for auth and tasks using your preferred test runner (jest/mocha).
